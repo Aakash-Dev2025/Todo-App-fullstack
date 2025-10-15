@@ -1,0 +1,86 @@
+/* ------------------------------
+   Login Page Styles
+   File: Login.css
+--------------------------------*/
+
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f9fafb;
+  font-family: "Poppins", sans-serif;
+}
+
+.login-form {
+  width: 360px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form h2 {
+  text-align: center;
+  color: #1f2937;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.login-form input {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.login-form input:focus {
+  border-color: #3b82f6;
+}
+
+.login-form button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #2563eb;
+}
+
+.signup-text {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #374151;
+}
+
+.signup-link {
+  color: #3b82f6;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.signup-link:hover {
+  color: #1d4ed8;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 500px) {
+  .login-form {
+    width: 90%;
+    padding: 24px;
+  }
+}
